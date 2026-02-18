@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nasir Hacker · cybersecurity & automation</title>
+  <title>Nasir Hacker · Cybersecurity & Automation</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
   <style>
     /* =====================================================
-       SNAPTOK-STYLE CYBERPUNK DESIGN (CLEAN + SIMPLE)
+       2026 GLOBAL DESIGN SYSTEM (SNAPTOK STYLE)
     ===================================================== */
     :root{
       --bg-1:#0f0c29;
@@ -53,7 +53,9 @@
       100%{background-position:0% 50%}
     }
 
-    /* particle canvas (lighter weight) */
+    /* =====================================================
+       PARTICLE CANVAS BACKGROUND
+    ===================================================== */
     #bgCanvas{
       position:fixed;
       top:0;
@@ -63,13 +65,15 @@
       z-index:-1;
     }
 
-    /* navigation */
+    /* =====================================================
+       NAVIGATION
+    ===================================================== */
     nav{
       position:fixed;
       top:0;
       left:0;
       width:100%;
-      padding:20px 40px;
+      padding:20px 60px;
       display:flex;
       justify-content:space-between;
       align-items:center;
@@ -104,7 +108,9 @@
       color:var(--neon-blue);
     }
 
-    /* ========== HAMBURGER (exact style from reference) ========== */
+    /* =====================================================
+       HAMBURGER MENU
+    ===================================================== */
     .hamburger-menu {
       position: relative;
       z-index: 1001;
@@ -200,7 +206,35 @@
       fill: currentColor;
     }
 
-    /* ========== FLOATING WHATSAPP (exact same style) ========== */
+    /* Theme Toggle Inside Menu */
+    .theme-options {
+      padding: 5px 0;
+    }
+
+    .theme-option {
+      padding: 8px 15px 8px 35px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s ease;
+      color: var(--text-dim);
+      font-size: 13px;
+      margin: 2px 0;
+    }
+
+    .theme-option:hover {
+      background: rgba(255,255,255,0.1);
+      color: var(--neon-blue);
+      transform: translateX(5px);
+    }
+
+    .theme-option.active {
+      color: var(--neon-blue);
+      background: rgba(0,255,255,0.1);
+    }
+
+    /* =====================================================
+       STYLISH WHATSAPP FLOATING ICON (BOTTOM RIGHT)
+    ===================================================== */
     .whatsapp-float {
       position: fixed;
       bottom: 100px;
@@ -307,7 +341,9 @@
       top: -50px;
     }
 
-    /* ========== OWNER INFO MODAL (exact same style) ========== */
+    /* =====================================================
+       OWNER INFO MODAL (UPDATED WITH WHATSAPP NUMBER)
+    ===================================================== */
     .modal-overlay {
       position: fixed;
       inset: 0;
@@ -391,7 +427,7 @@
     }
 
     .info-label {
-      width: 100px;
+      width: 120px;
       font-weight: 600;
       color: var(--neon-blue);
     }
@@ -399,6 +435,27 @@
     .info-value {
       flex: 1;
       color: var(--text-main);
+    }
+
+    .info-value a {
+      color: #25D366;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .info-value a:hover {
+      color: var(--neon-pink);
+      transform: scale(1.05);
+    }
+
+    .info-value a svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
     }
 
     .profession-list {
@@ -421,14 +478,24 @@
       font-size: 20px;
     }
 
-    /* ========== MAIN CONTENT SECTIONS ========== */
+    .whatsapp-number {
+      background: rgba(37, 211, 102, 0.1);
+      border-radius: 30px;
+      padding: 5px 12px;
+      display: inline-block;
+      border: 1px solid rgba(37, 211, 102, 0.3);
+    }
+
+    /* =====================================================
+       MAIN HERO SECTION
+    ===================================================== */
     .hero{
       min-height:100vh;
       display:flex;
       flex-direction:column;
       justify-content:center;
       align-items:center;
-      padding:100px 20px 60px;
+      padding:100px 20px 40px;
       text-align:center;
     }
 
@@ -489,9 +556,9 @@
       box-shadow:0 0 100px rgba(0,255,255,0.2);
     }
 
-    /* projects grid */
+    /* Projects Grid */
     .section-title {
-      font-size:36px;
+      font-size:40px;
       font-weight:800;
       margin:60px 0 30px;
       text-align:center;
@@ -557,7 +624,7 @@
       color:var(--neon-pink);
     }
 
-    /* faq section */
+    /* FAQ Section (interactive) */
     .faq-section {
       max-width:800px;
       margin:0 auto 80px;
@@ -600,7 +667,7 @@
     }
 
     .faq-item.active .faq-answer {
-      max-height:150px;
+      max-height:200px;
       padding:0 20px 20px;
       border-top:1px solid var(--glass-border);
     }
@@ -614,12 +681,14 @@
       font-size:13px;
       color:var(--text-dim);
       text-align:center;
+      letter-spacing:1px;
+      text-shadow:0 0 15px var(--neon-blue);
     }
 
     /* responsive */
     @media(max-width:768px){
       nav{
-        padding:20px 25px;
+        padding:20px 30px;
       }
       .hero-title{
         font-size:40px;
@@ -664,13 +733,32 @@
     <div class="nav-logo">Nasir Hacker</div>
     <div class="nav-links">
       <a href="#home">Home</a>
-      <!-- hamburger menu (only owner info inside) -->
+      
+      <!-- Hamburger Menu -->
       <div class="hamburger-menu">
         <div class="hamburger-icon" id="hamburgerIcon">
           <span></span><span></span><span></span>
         </div>
+        
+        <!-- Dropdown Menu -->
         <div class="dropdown-menu" id="dropdownMenu">
-          <!-- owner info menu item -->
+          <!-- Theme Options -->
+          <div class="menu-item" style="cursor: default; pointer-events: none;">
+            <svg viewBox="0 0 24 24" width="18" height="18">
+              <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" fill="none" stroke-width="2"/>
+              <circle cx="12" cy="12" r="3" fill="currentColor"/>
+            </svg>
+            <span>Theme Options</span>
+          </div>
+          <div class="theme-options">
+            <div class="theme-option" onclick="setTheme('cyber')">✨ Cyberpunk</div>
+            <div class="theme-option" onclick="setTheme('aurora')">🌌 Aurora</div>
+            <div class="theme-option" onclick="setTheme('matrix')">💚 Matrix</div>
+          </div>
+          
+          <div style="height: 1px; background: var(--glass-border); margin: 8px 0;"></div>
+          
+          <!-- Owner Info Menu Item -->
           <div class="menu-item" id="ownerInfoMenuItem">
             <svg viewBox="0 0 24 24" width="18" height="18">
               <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke="currentColor" fill="none" stroke-width="2"/>
@@ -683,9 +771,11 @@
     </div>
   </nav>
 
-  <!-- floating whatsapp (exact same) -->
+  <!-- STYLISH WHATSAPP FLOATING ICON with Emoji-Rich Message -->
   <div class="whatsapp-float">
-    <a href="https://wa.me/923057175014?text=👋%20Hey%20*Nasir%20Hacker*%21%20I%20saw%20your%20profile..." target="_blank" class="whatsapp-button">
+    <a href="https://wa.me/923057175014?text=👋%20Hey%20*Nasir%20Hacker*%21%20%F0%9F%98%8A%0A%0AI%20came%20across%20your%20website%20and%20I%20have%20a%20question%3A%0A%0A❓%20*%5BPut%20your%20question%20here%5D*%0A%0A⭐%20I%20really%20like%20your%20work%21%20Please%20help%20me%20out.%0A%0A🙏%20Thanks%21" 
+       target="_blank" 
+       class="whatsapp-button">
       <svg class="whatsapp-icon" viewBox="0 0 24 24">
         <path d="M19.077 4.928C17.191 3.041 14.683 2 12.006 2 6.798 2 2.548 6.193 2.54 11.393c-.003 1.747.456 3.457 1.328 4.985L2.25 21.75l5.433-1.566c1.494.832 3.175 1.274 4.902 1.276h.004c5.192 0 9.444-4.194 9.452-9.394.004-2.512-1.01-4.872-2.914-6.758zM12.025 20.031h-.003c-1.488 0-2.944-.403-4.211-1.159l-.302-.18-3.227.93.992-3.146-.174-.31a8.416 8.416 0 0 1-1.288-4.468c.008-4.656 3.794-8.438 8.46-8.438 2.256 0 4.377.88 5.973 2.478 1.592 1.594 2.467 3.713 2.463 5.966-.008 4.656-3.795 8.437-8.463 8.437zM16.293 14.1c-.242-.121-1.432-.706-1.654-.787-.222-.08-.383-.121-.544.121-.161.242-.625.787-.766.948-.141.161-.282.181-.524.06-.868-.404-1.584-1.113-2.165-1.92-.163-.242-.017-.373.115-.578.094-.145.213-.316.284-.476.081-.16.041-.302-.02-.424-.061-.121-.544-1.311-.746-1.796-.196-.472-.396-.404-.544-.414-.142-.01-.302-.01-.462-.01s-.423.06-.644.302c-.221.242-.847.827-.847 2.018 0 1.19.867 2.341.989 2.502.121.161 1.673 2.663 4.134 3.631.576.222 1.032.358 1.386.46.586.168 1.12.144 1.543.088.473-.064 1.456-.595 1.662-1.17.206-.575.206-1.069.144-1.17-.061-.101-.222-.161-.464-.283z"/>
       </svg>
@@ -696,15 +786,20 @@
     </a>
   </div>
 
-  <!-- owner modal (UPDATED with correct age, city, education) -->
+  <!-- Owner Info Modal (UPDATED WITH WHATSAPP NUMBER) -->
   <div class="modal-overlay" id="ownerModal">
     <div class="modal-card">
       <div class="modal-close" id="closeModal">✕</div>
       <h2 class="modal-title">Owner Information</h2>
+      
       <div class="owner-info">
-        <div class="info-row"><div class="info-label">Name:</div><div class="info-value">Nasir Hacker</div></div>
         <div class="info-row">
-          <div class="info-label">Profession:</div>
+          <div class="info-label">👤 Name:</div>
+          <div class="info-value">Nasir Hacker</div>
+        </div>
+        
+        <div class="info-row">
+          <div class="info-label">💼 Profession:</div>
           <div class="info-value">
             <ul class="profession-list">
               <li>Cybersecurity Expert</li>
@@ -714,14 +809,38 @@
             </ul>
           </div>
         </div>
-        <div class="info-row"><div class="info-label">Age:</div><div class="info-value">20 Years</div></div>
-        <div class="info-row"><div class="info-label">City:</div><div class="info-value">Bhakkar, Punjab, Pakistan</div></div>
-        <div class="info-row"><div class="info-label">Education:</div><div class="info-value">Student of BSCS (Computer Science)</div></div>
+        
+        <div class="info-row">
+          <div class="info-label">📱 WhatsApp:</div>
+          <div class="info-value">
+            <a href="https://wa.me/923057175014?text=👋%20Hi%20Nasir!%20I%20saw%20your%20website%20and%20I'm%20interested%20in%20your%20services.%20Can%20you%20help%20me%3F" target="_blank" class="whatsapp-number">
+              <svg viewBox="0 0 24 24" width="16" height="16">
+                <path d="M19.077 4.928C17.191 3.041 14.683 2 12.006 2 6.798 2 2.548 6.193 2.54 11.393c-.003 1.747.456 3.457 1.328 4.985L2.25 21.75l5.433-1.566c1.494.832 3.175 1.274 4.902 1.276h.004c5.192 0 9.444-4.194 9.452-9.394.004-2.512-1.01-4.872-2.914-6.758zM12.025 20.031h-.003c-1.488 0-2.944-.403-4.211-1.159l-.302-.18-3.227.93.992-3.146-.174-.31a8.416 8.416 0 0 1-1.288-4.468c.008-4.656 3.794-8.438 8.46-8.438 2.256 0 4.377.88 5.973 2.478 1.592 1.594 2.467 3.713 2.463 5.966-.008 4.656-3.795 8.437-8.463 8.437zM16.293 14.1c-.242-.121-1.432-.706-1.654-.787-.222-.08-.383-.121-.544.121-.161.242-.625.787-.766.948-.141.161-.282.181-.524.06-.868-.404-1.584-1.113-2.165-1.92-.163-.242-.017-.373.115-.578.094-.145.213-.316.284-.476.081-.16.041-.302-.02-.424-.061-.121-.544-1.311-.746-1.796-.196-.472-.396-.404-.544-.414-.142-.01-.302-.01-.462-.01s-.423.06-.644.302c-.221.242-.847.827-.847 2.018 0 1.19.867 2.341.989 2.502.121.161 1.673 2.663 4.134 3.631.576.222 1.032.358 1.386.46.586.168 1.12.144 1.543.088.473-.064 1.456-.595 1.662-1.17.206-.575.206-1.069.144-1.17-.061-.101-.222-.161-.464-.283z"/>
+              </svg>
+              +92 305 7175014
+            </a>
+          </div>
+        </div>
+        
+        <div class="info-row">
+          <div class="info-label">🎂 Age:</div>
+          <div class="info-value">20 Years</div>
+        </div>
+        
+        <div class="info-row">
+          <div class="info-label">📍 City:</div>
+          <div class="info-value">Bhakkar, Punjab, Pakistan</div>
+        </div>
+        
+        <div class="info-row">
+          <div class="info-label">📚 Education:</div>
+          <div class="info-value">Student of BSCS</div>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- main hero (with full visible title) -->
+  <!-- HERO SECTION -->
   <section class="hero" id="home">
     <h1 class="hero-title">Nasir Hacker</h1>
     <p class="hero-sub">Cybersecurity Expert · Ethical Hacker · Automation Architect</p>
@@ -776,50 +895,63 @@
     </div>
   </div>
 
-  <div class="footer-note">© 2026 Nasir Hacker — simple, clean, powerful</div>
+  <div class="footer-note">© 2026 Nasir Hacker — Built with SnapTube style</div>
 
-  <!-- particle background & interactions -->
   <script>
-    (function(){
-      const canvas = document.getElementById('bgCanvas');
-      const ctx = canvas.getContext('2d');
-      let w = canvas.width = window.innerWidth;
-      let h = canvas.height = window.innerHeight;
-      
-      let particles = [];
-      for(let i=0;i<60;i++){
-        particles.push({
-          x: Math.random()*w,
-          y: Math.random()*h,
-          r: Math.random()*2+1,
-          vx: (Math.random()-0.5)*0.4,
-          vy: (Math.random()-0.5)*0.4
-        });
-      }
-      
-      function draw(){
-        ctx.clearRect(0,0,w,h);
-        ctx.fillStyle = 'rgba(0,255,255,0.5)';
-        particles.forEach(p=>{
-          p.x += p.vx;
-          p.y += p.vy;
-          if(p.x<0||p.x>w) p.vx*=-1;
-          if(p.y<0||p.y>h) p.vy*=-1;
-          ctx.beginPath();
-          ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
-          ctx.fill();
-        });
-        requestAnimationFrame(draw);
-      }
-      draw();
-      
-      window.addEventListener('resize',()=>{
-        w = canvas.width = window.innerWidth;
-        h = canvas.height = window.innerHeight;
-      });
-    })();
+    /* =====================================================
+       PARTICLE BACKGROUND ENGINE
+    ===================================================== */
+    const canvas = document.getElementById("bgCanvas");
+    const ctx = canvas.getContext("2d");
 
-    // hamburger and modal logic
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+
+    let particles = [];
+
+    class Particle{
+      constructor(){
+        this.x = Math.random() * canvas.width;
+        this.y = Math.random() * canvas.height;
+        this.radius = Math.random() * 2 + 1;
+        this.speedX = (Math.random() - 0.5) * 0.5;
+        this.speedY = (Math.random() - 0.5) * 0.5;
+      }
+      update(){
+        this.x += this.speedX;
+        this.y += this.speedY;
+        if(this.x < 0 || this.x > canvas.width) this.speedX *= -1;
+        if(this.y < 0 || this.y > canvas.height) this.speedY *= -1;
+      }
+      draw(){
+        ctx.beginPath();
+        ctx.arc(this.x,this.y,this.radius,0,Math.PI*2);
+        ctx.fillStyle = "rgba(0,255,255,0.6)";
+        ctx.fill();
+      }
+    }
+
+    function initParticles(){
+      particles = [];
+      for(let i=0;i<120;i++) particles.push(new Particle());
+    }
+    function animateParticles(){
+      ctx.clearRect(0,0,canvas.width,canvas.height);
+      particles.forEach(p=>{ p.update(); p.draw(); });
+      requestAnimationFrame(animateParticles);
+    }
+    initParticles();
+    animateParticles();
+
+    window.addEventListener("resize",()=>{
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      initParticles();
+    });
+
+    /* =====================================================
+       HAMBURGER MENU FUNCTIONALITY
+    ===================================================== */
     const hamburgerIcon = document.getElementById('hamburgerIcon');
     const dropdownMenu = document.getElementById('dropdownMenu');
 
@@ -836,7 +968,9 @@
       }
     });
 
-    // owner modal
+    /* =====================================================
+       OWNER INFO MODAL
+    ===================================================== */
     const ownerModal = document.getElementById('ownerModal');
     const ownerInfoMenuItem = document.getElementById('ownerInfoMenuItem');
     const closeModal = document.getElementById('closeModal');
@@ -859,17 +993,42 @@
       if (e.key === 'Escape' && ownerModal.classList.contains('active')) closeModalFunc();
     });
 
-    // smooth scroll for home link
-    document.querySelector('a[href="#home"]').addEventListener('click', (e) => {
-      e.preventDefault();
-      document.getElementById('home').scrollIntoView({behavior:'smooth'});
-    });
+    /* =====================================================
+       THEME ENGINE
+    ===================================================== */
+    function setTheme(type){
+      if(type==="cyber"){
+        document.documentElement.style.setProperty("--neon-blue","#00f5ff");
+        document.documentElement.style.setProperty("--neon-pink","#ff00c8");
+      }
+      if(type==="aurora"){
+        document.documentElement.style.setProperty("--neon-blue","#00ffcc");
+        document.documentElement.style.setProperty("--neon-pink","#3366ff");
+      }
+      if(type==="matrix"){
+        document.documentElement.style.setProperty("--neon-blue","#00ff00");
+        document.documentElement.style.setProperty("--neon-pink","#009933");
+      }
+      // Close menu after theme selection
+      hamburgerIcon.classList.remove('active');
+      dropdownMenu.classList.remove('active');
+    }
 
-    // FAQ toggle
+    /* =====================================================
+       FAQ TOGGLE
+    ===================================================== */
     document.querySelectorAll('.faq-item').forEach(item => {
       item.addEventListener('click', () => {
         item.classList.toggle('active');
       });
+    });
+
+    /* =====================================================
+       SMOOTH SCROLL FOR HOME LINK
+    ===================================================== */
+    document.querySelector('a[href="#home"]').addEventListener('click', (e) => {
+      e.preventDefault();
+      document.getElementById('home').scrollIntoView({behavior:'smooth'});
     });
   </script>
 </body>
